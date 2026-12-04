@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1f4e79,100:0d9488&height=190&section=header&text=Dina%20Abdelaziz%20Elnaggar&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Squad%20Lead%20%7C%20Full%20Stack%20Engineer&descAlignY=58&descSize=18" alt="Dina Abdelaziz Elnaggar - Squad Lead | Full Stack Engineer" width="100%" />
 
 <a href="https://dinaelnaggar.github.io/Dina-Abdelaziz.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=900&color=0D9488&center=true&vCenter=true&width=620&lines=Leading+a+full+stack+squad+%F0%9F%9A%80;Laravel+%E2%80%A2+Node.js+%E2%80%A2+NestJS+%E2%80%A2+Vue.js+%E2%80%A2+AWS;Code+reviews%2C+mentoring%2C+and+unblocking+teams;Secure+APIs+for+healthcare%2C+ERP+%26+SaaS;AI-assisted+development+%26+prompt+engineering" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=900&color=0D9488&center=true&vCenter=true&width=620&lines=Leading+a+full+stack+squad+%F0%9F%9A%80;Laravel+%E2%80%A2+Node.js+%E2%80%A2+NestJS+%E2%80%A2+React+%E2%80%A2+Next.js+%E2%80%A2+AWS;Code+reviews%2C+mentoring%2C+and+unblocking+teams;Secure+APIs+for+healthcare%2C+ERP+%26+SaaS;AI-assisted+development+%26+prompt+engineering" alt="Typing intro" />
 </a>
 
 <p>
@@ -22,7 +22,7 @@ I'm a **Squad Lead and Full Stack Engineer** with **3+ years of experience** bui
 - 🧭 **Leading a squad**: breaking down requirements, planning and assigning tasks, and owning delivery end to end
 - 🔍 **Reviewing code** to keep quality, security, and architecture consistent across projects
 - 🤝 **Unblocking and mentoring** teammates through pairing, review feedback, and knowledge sharing
-- 🛠️ **Hands-on full stack**: REST APIs, databases, integrations, and Blade/Vue.js interfaces
+- 🛠️ **Hands-on full stack**: REST APIs, databases, integrations, and React, Next.js, Vue.js & Blade interfaces
 - 🤖 **AI-assisted engineering**: prompt engineering and AI tools for faster coding, reviews, debugging, and docs
 - 🔐 **Security-minded**: HIPAA-compliant systems, PII/PHI data handling, JWT/OAuth 2.0, rate limiting
 
@@ -50,7 +50,7 @@ I'm a **Squad Lead and Full Stack Engineer** with **3+ years of experience** bui
 <p align="center">
   <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,nestjs,express,js&perline=6" alt="Backend" /><br/>
   <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,aws,docker,git,github&perline=7" alt="Data and DevOps" /><br/>
-  <img src="https://skillicons.dev/icons?i=vue,html,css,bootstrap,jquery&perline=5" alt="Frontend and tools" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,html,css,bootstrap,jquery&perline=7" alt="Frontend and tools" />
 </p>
 
 <div align="center">
